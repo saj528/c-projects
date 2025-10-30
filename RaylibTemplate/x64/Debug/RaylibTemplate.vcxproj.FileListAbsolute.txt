@@ -1,0 +1,3 @@
+C:\Users\ALex\Desktop\Spring\C++Projects\RaylibTemplate\x64\Debug\RaylibTemplate.exe
+C:\Users\ALex\Desktop\Spring\C++Projects\RaylibTemplate\x64\Debug\RaylibTemplate.vcxproj.CopyComplete
+C:\Users\ALex\Desktop\Spring\C++Projects\RaylibTemplate\x64\Debug\raylib.dll

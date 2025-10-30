@@ -1,0 +1,3 @@
+C:\Users\ALex\Desktop\Spring\C++Projects\ScarfyRotation\x64\Debug\ScarfyRotation.vcxproj.CopyComplete
+C:\Users\ALex\Desktop\Spring\C++Projects\ScarfyRotation\x64\Debug\ScarfyRotation.exe
+C:\Users\ALex\Desktop\Spring\C++Projects\ScarfyRotation\x64\Debug\raylib.dll

@@ -1,0 +1,6 @@
+﻿  Prototyping.cpp
+C:\Users\ALex\Desktop\Spring\C++Projects\Prototyping\Prototyping.cpp(43,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ALex\Desktop\Spring\C++Projects\Prototyping\Prototyping.cpp(43,26): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Prototyping.vcxproj -> C:\Users\ALex\Desktop\Spring\C++Projects\Prototyping\x64\Debug\Prototyping.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

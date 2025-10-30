@@ -1,0 +1,3 @@
+C:\Users\ALex\Desktop\Spring\C++Projects\Platformer\x64\Debug\Platformer.vcxproj.CopyComplete
+C:\Users\ALex\Desktop\Spring\C++Projects\Platformer\x64\Debug\Platformer.exe
+C:\Users\ALex\Desktop\Spring\C++Projects\Platformer\x64\Debug\raylib.dll

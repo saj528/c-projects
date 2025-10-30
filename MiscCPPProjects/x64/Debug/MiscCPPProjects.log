@@ -1,0 +1,5 @@
+﻿  Student.cpp
+C:\Users\ALex\Desktop\Spring\C++Projects\MiscCPPProjects\CGPACalculator\Student.cpp(15,46): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  MiscCPPProjects.vcxproj -> C:\Users\ALex\Desktop\Spring\C++Projects\MiscCPPProjects\x64\Debug\MiscCPPProjects.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

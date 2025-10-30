@@ -1,0 +1,6 @@
+﻿  Platformer.cpp
+C:\Users\ALex\Desktop\Spring\C++Projects\Platformer\Platformer.cpp(126,54): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ALex\Desktop\Spring\C++Projects\Platformer\Platformer.cpp(126,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Platformer.vcxproj -> C:\Users\ALex\Desktop\Spring\C++Projects\Platformer\x64\Debug\Platformer.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
